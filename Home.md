@@ -19,6 +19,6 @@ The research of over 12 papers that outline novel techniques in the conversation
 
 Argument Mining
 
-Argument mining are techniques that recognize evidence over huge volumes of data and congregate them in engrossing narratives. In a paper titled “Show Me Your Evidence-an Automatic Method for Context Dependent Evidence Detection”, IBM researchers proposed a supervised method for detecting evidence related to a specific claim in unstructured corpus of data. The paper titled “Argument Relation Classification Using a Joint Inference Model”, proposes a joint inference method that combines data from different corpus into a compelling argument. There are various technical approaches to identify the evidence and argument in the text. Evidence supporting and contesting a claim share many semantic and syntactic features.
+Argument mining is techniques that recognize evidence over huge volumes of data and congregate them in engrossing narratives. In a paper titled “Show Me Your Evidence-an Automatic Method for Context-Dependent Evidence Detection”, IBM researchers proposed a supervised method for detecting evidence related to a specific claim in an unstructured corpus of data. The paper titled “Argument Relation Classification Using a Joint Inference Model”, proposes a joint inference method that combines data from different corpus into a compelling argument. There are various technical approaches to identify the evidence and argument in the text. Evidence supporting and contesting a claim share many semantic and syntactic features.
 
 
